@@ -1,0 +1,19 @@
+{
+  "name": "Pantry Pulse",
+  "short_name": "PantryPulse",
+  "description": "Generate recipes from ingredients already in your kitchen.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#061014",
+  "theme_color": "#071013",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["food", "utilities"],
+  "lang": "en-US"
+}
